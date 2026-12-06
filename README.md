@@ -33,7 +33,7 @@
     <tr>
     <td> 
     <p align="center">
-          <img src="./profile/stats.svg" width="450px" height="300px" alt="GitHub stats Card" />
+          <img src="https://github-stats-extended.vercel.app/api?username=andrea-acampora&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=gruvbox" width="450px" height="300px" alt="GitHub stats Card" />
     <br>
   </p> 
 </td>
