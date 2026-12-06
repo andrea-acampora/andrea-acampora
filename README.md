@@ -46,7 +46,7 @@
 </tr>
   <tr>
     <td colspan="2">
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=andrea-acampora&theme=github" />
+          <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=andrea-acampora&theme=github" />
     </td>
   </tr>
 </table>
